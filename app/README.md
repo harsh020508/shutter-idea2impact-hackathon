@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **🏆 HACKATHON PROJECT** — Shutter was built for the **Idea2Impact Hackathon**. This repository is the team's hackathon submission, built and shipped under time pressure.
+
 # Shutter
 
 A B2B retail SaaS platform for Indian kirana stores. Shutter helps small retailers manage inventory, generate QR bills, get AI-powered insights, trade surplus stock with nearby stores, and visualize demand heatmaps.
